@@ -164,7 +164,7 @@ API 枠の生成（画像・読み上げ・音楽・動画）以外のツール�
 | `GEMINI_BUDDY_CONSULT_MODEL` | `gemini-4-neon-high` | `gemini_consult` の `agy` モデル |
 | `GEMINI_BUDDY_MEDIA_MODEL` | `gemini-4-hydrogen-high` | `gemini_analyze_media` の `agy` モデル |
 | `GEMINI_BUDDY_AGY_IMAGE_MODEL` | `gemini-4-hydrogen-high` | `backend="agy"` の画像生成で使う `agy` モデル |
-| `GEMINI_BUDDY_IMAGE_MODEL` | `gemini-nano-banana-2.1` | API の画像生成モデル |
+| `GEMINI_BUDDY_IMAGE_MODEL` | `gemini-nano-banana-3` | API の画像生成モデル |
 | `GEMINI_BUDDY_TTS_MODEL` | `gemini-3.8-flash-tts` | API の読み上げモデル |
 | `GEMINI_BUDDY_MUSIC_MODEL` | `lyria-3.5` | 音楽のモデル（`lyria-3-clip-preview` は 30 秒固定） |
 | `GEMINI_BUDDY_VIDEO_MODEL` | `gemini-omni-1.2-flash` | 動画のモデル |
